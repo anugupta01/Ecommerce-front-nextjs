@@ -1,9 +1,9 @@
-#  Electronic Gadgets E-commerce Website using Next.js 16.5.0
+#  Electronic Gadgets E-commerce Website using Next.js 16.5.1
 
 **architecture and functionality** to the Next.js, deliberately showcasing Next.js's advanced features. Run
 `npm install && npm run build` to verify locally.
  
-| Next.js 16 |
+| Next.js 16.5.1 |
 | App Router file tree |
 |`app/product/[id]`, `app/category/[id]` dynamic segments |
 | `ApiServiceService` (hardcoded array) |
